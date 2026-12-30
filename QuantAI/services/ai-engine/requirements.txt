@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+ib_async
+pandas
+numpy
+sqlalchemy
+asyncpg
+pydantic
+pydantic-settings
+redis
+httpx
+structlog
+python-dotenv
+pytest
+pytest-asyncio
+ruff
+mypy

@@ -1,0 +1,17 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+.env.*
+!.env.example
+*.log
+datasets/
+*.pt
+*.pth
+*.onnx

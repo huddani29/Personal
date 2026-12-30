@@ -1,0 +1,9 @@
+from typing import Protocol
+
+
+class BrokerAdapter(Protocol):
+    """Broker boundary. Foundation v1 does not place orders."""
+
+    async def connect(self) -> None: ...
+    async def disconnect(self) -> None: ...
+    async def is_connected(self) -> bool: ...
